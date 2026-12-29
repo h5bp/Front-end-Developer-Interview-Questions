@@ -45,7 +45,7 @@
     "@11ty/eleventy-plugin-syntaxhighlight": "^5.0.2",
     "all-contributors-cli": "^7.0.1",
     "clean-css": "^5.3.3",
-    "html-minifier": "^5.0.2",
+    "html-minifier": "^5.5.1",
     "luxon": "^3.7.2",
     "markdown-it": "^15.0.3",
     "markdown-it-anchor": "^10.1.0",
