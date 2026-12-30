@@ -50,6 +50,9 @@ lang: pt
 * Qual papel você vê para si mesmo?
 * Explique a diferença entre cookies, armazenamento de sessão e armazenamento local?
 * Você pode explicar o que acontece quando você insere uma URL no navegador?
+* Qual é a diferença entre a renderização no servidor (SSR) e a renderização no cliente (CSR)? Quais são as vantagens e desvantagens de cada abordagem?
+  * Você conhece a renderização estática?
+  * E a reidratação?
 
 #### [[⬆]](#toc) <a name='html'>Perguntas sobre HTML:</a>
 
