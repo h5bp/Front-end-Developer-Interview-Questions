@@ -33,7 +33,7 @@ lang : he
 
 <h2>כיצד לסייע לפרויקט</h2>
 <ol>
-  <li><a href="https://github.com/hakabuk/Front-end-Developer-Interview-Questions/blob/master/CONTRIBUTORS.md">רשימת המשתתפים</a></li>
+  <li><a href="https://github.com/h5bp/Front-end-Developer-Interview-Questions/blob/master/CONTRIBUTORS.md">רשימת המשתתפים</a></li>
   <li><a href="https://github.com/h5bp/Front-end-Developer-Interview-Questions/blob/master/.github/CONTRIBUTING.md">כיצד לתרום לפרויקט</a></li>
   <li><a href="https://github.com/h5bp/Front-end-Developer-Interview-Questions/blob/master/LICENSE.md">רשיונות</a></li>
 </ol>
